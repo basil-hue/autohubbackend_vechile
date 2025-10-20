@@ -1,0 +1,77 @@
+
+
+
+
+//api call for listing all vehicle
+
+###
+GET  http://127.0.0.1:8000/api/vehicles
+
+// api call for adding Vehicles
+
+###
+POST http://127.0.0.1:8000/api/vehicles/
+Content-Type: application/json
+
+
+
+{
+  "title": 
+    "Pajero"
+  ,
+  "running_km": 85000
+    
+  ,
+  "year": 2012
+    
+  ,
+  "color": 
+    "white"
+  ,
+  "brand": 
+    "Mistubishi"
+  ,
+  "model": 
+    "automatic"
+  ,
+  "location": 
+    "kochi"
+  ,
+  "price":1000000 
+    
+  
+}
+
+
+/// api call for fetching a specific vehicle detail
+
+###
+GET http://127.0.0.1:8000/api/vehicles/2/
+
+/// api call for deleting 
+
+###
+DELETE http://127.0.0.1:8000/api/vehicles/2/
+
+/// api call for updating 
+
+###
+PUT http://127.0.0.1:8000/api/vehicles/1/
+Content-Type: application/json
+
+  {
+    "id": 1,
+    "title": "Fortuner",
+    "running_km": 75000,
+    "year": "2015",
+    "fuel_type": "petrol",
+    "owner_type": "second_owner",
+    "color": "Black",
+    "description": null,
+    "brand": "Toyota",
+    "model": "automatic",
+    "location": "kochi",
+    "price": 100000,
+    "category": "bike"
+  }
+
