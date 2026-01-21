@@ -46,7 +46,7 @@ Content-Type: application/json
 /// api call for fetching a specific vehicle detail
 
 ###
-GET http://127.0.0.1:8000/api/vehicles/2/
+GET http://127.0.0.1:8000/api/vehicles/4/
 
 /// api call for deleting 
 
